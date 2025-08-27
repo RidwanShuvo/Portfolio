@@ -1,11 +1,9 @@
-
-
 /*--------------------------------------------------------------
-# General
+# General         
 --------------------------------------------------------------*/
 body {
-  font-family: "Open Sans", sans-serif;
-  color: #272829;
+    font-family: "Open Sans", sans-serif;
+    color: #272829;
 }
 
 a {
@@ -230,28 +228,28 @@ h1, h2, h3, h4, h5, h6 {
   min-width: 300px;
 }
 
-#hero h1 {
-  margin: 0 0 10px 0;
+#hero h2 {
+  margin: 0 0 15px 0;
   font-size: 72px;
   font-weight: 700;
   line-height: 56px;
-  background: linear-gradient(to right, #7ff9ff, #f55ccf, #ff0078, #fcef3a);
+  background: linear-gradient(to right, #000303, #855cf5, #0d0895, #000000);
   -webkit-text-fill-color: transparent;
   -webkit-background-clip: text;
 }
 
 #hero p {
-  color: #8adeff;
+  color: #ffffff;
   margin-bottom: 50px;
   font-size: 26px;
   font-family: "Poppins", sans-serif;
 }
 
 #hero p span {
-  color: #8adeff;
+  color: #000000;
   padding-bottom: 4px;
   letter-spacing: 1px;
-  border-bottom: 3px solid #149ddd;
+  border-bottom: 3px solid #090565;
 }
 
 @media (min-width: 1024px) {
@@ -271,6 +269,8 @@ h1, h2, h3, h4, h5, h6 {
     margin-bottom: 30px;
   }
 }
+
+
 
 /*--------------------------------------------------------------
 # Sections General
